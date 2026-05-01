@@ -14,8 +14,8 @@
   ~ limitations under the License.
   -->
 <Controller id="decor_frost_overlay_controller">
-    <ControllerName>com.android.systemui.car.wm.scalableui.view.PanelOverlayController</ControllerName>
-    <View>com.android.systemui.car.wm.scalableui.view.PanelOverlay</View>
+    <ControllerName>com.android.systemui.car.wm.scalableui.view.overlay.PanelOverlayController</ControllerName>
+    <View>com.android.systemui.car.wm.scalableui.view.overlay.DefaultPanelOverlay</View>
     <OverlayPanelId>map_panel</OverlayPanelId>
     <BackgroundColor>#46000000</BackgroundColor>
 </Controller>
