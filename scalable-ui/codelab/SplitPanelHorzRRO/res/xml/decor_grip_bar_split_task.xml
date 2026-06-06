@@ -14,7 +14,7 @@
   ~ limitations under the License.
   -->
 
-<Panel id="decor_grip_bar_split_task" defaultVariant="@id/closed" role="@string/decor_split_grip_bar_provider" controller="@xml/decor_grib_bar_split_controller">
+<DecorPanel id="decor_grip_bar_split_task" defaultVariant="@id/closed" role="@string/decor_split_grip_bar_provider" controller="@xml/decor_grib_bar_split_controller">
     <Variant id="@+id/base">
         <Layer layer="@integer/decor_grip_bar_panel_layer"/>
         <Visibility isVisible="true"/>
@@ -48,11 +48,10 @@
         <Transition onEvent="_System_EnterSuwEvent" toVariant="@id/closed"/>
         <Transition onEvent="_System_ExitSuwEvent" toVariant="@id/closed"/>
         <Transition onEvent="close_app_grid" toVariant="@id/closed"/>
-        <Transition onEvent="_User_DragEvent_split_increase"  toVariant="@id/drag"/>
-        <Transition onEvent="_User_DragEvent_split_decrease"  toVariant="@id/drag"/>
+        <Transition onEvent="_User_DragEvent_split"  toVariant="@id/drag"/>
 
         <Transition onEvent="_Drag_TaskSplitEvent_f0" toVariant="@id/opened_left"/>
         <Transition onEvent="_Drag_TaskSplitEvent_f50" toVariant="@id/opened_center"/>
         <Transition onEvent="_Drag_TaskSplitEvent_f100" toVariant="@id/opened_right"/>
     </Transitions>
-</Panel>
+</DecorPanel>
