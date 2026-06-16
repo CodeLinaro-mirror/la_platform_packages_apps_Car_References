@@ -65,7 +65,6 @@ public class InsetsTestActivity extends AppCompatActivity {
             Insets tappableElement = insets.getInsets(Type.tappableElement());
             Insets systemBars = insets.getInsets(Type.systemBars());
             Insets systemOverlay = insets.getInsets(Type.systemOverlays());
-            Insets all = insets.getInsets(Type.all());
 
             Log.d(TAG, "Insets changed:");
             Log.d(TAG, "Status Bar Inset: " + statusBar.toString());
@@ -75,7 +74,6 @@ public class InsetsTestActivity extends AppCompatActivity {
             Log.d(TAG, "Tappable Element Inset: " + tappableElement.toString());
             Log.d(TAG, "System Bars Inset: " + systemBars.toString());
             Log.d(TAG, "System overlay Inset: " + systemOverlay.toString());
-            Log.d(TAG, "ALL Inset: " + all.toString());
 
             // Set text
             statusBarText.setText("Status Bar Inset: " + statusBar);
